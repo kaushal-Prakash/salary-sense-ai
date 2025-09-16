@@ -1,0 +1,98 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# --------------------
+# Jupyter
+# --------------------
+.ipynb_checkpoints
+*.ipynb_save
+
+# --------------------
+# Environments
+# --------------------
+.env
+.venv/
+venv/
+ENV/
+env/
+*.conda
+*.virtualenv
+
+# --------------------
+# Data files
+# --------------------
+*.csv
+*.tsv
+*.json
+*.xml
+*.xlsx
+*.xls
+*.h5
+*.parquet
+*.feather
+*.db
+*.sqlite
+*.pickle
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# Large datasets (keep them out of git, use DVC/Git LFS instead)
+data/
+datasets/
+*.zip
+*.tar
+*.gz
+*.bz2
+
+# --------------------
+# ML Models & Checkpoints
+# --------------------
+*.h5
+*.hdf5
+*.pb
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.weights
+checkpoints/
+models/
+
+# --------------------
+# Logs & Outputs
+# --------------------
+logs/
+*.log
+*.out
+*.err
+*.txt
+wandb/
+mlruns/
+tensorboard/
+lightning_logs/
+
+# --------------------
+# IDE / OS files
+# --------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Misc
+# --------------------
+*.bak
+*.swp
+
